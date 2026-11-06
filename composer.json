@@ -1,5 +1,5 @@
 {
-    "name": "xqkeji/xq-com-xq-mask",
+    "name": "xqkeji/xq-res-xq-mask",
     "description": "基于Bootstrap的modal组件的遮罩层的PHP的Composer包。",
     "type": "library",
     "license": "SSPL-1.0",
@@ -18,7 +18,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-xq-mask/src/":"resource/xq-mask/"
+                    "vendor/xqkeji/xq-res-xq-mask/src/":"resource/xq-mask/"
                 }]
             }
         ],
@@ -32,7 +32,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-xq-mask/src/":"resource/xq-mask/"
+                    "vendor/xqkeji/xq-res-xq-mask/src/":"resource/xq-mask/"
                 }]
             }
         ],
