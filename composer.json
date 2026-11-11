@@ -18,7 +18,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-xq-mask/src/":"resource/xq-mask/"
+                    "vendor/xqkeji/xq-res-xq-mask/src/":"www/assets/xq-mask/"
                 }]
             }
         ],
@@ -26,13 +26,13 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "resource/xq-mask/":"resource/xq-mask/"
+                    "www/assets/xq-mask/":"www/assets/xq-mask/"
                 }]
             },
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-xq-mask/src/":"resource/xq-mask/"
+                    "vendor/xqkeji/xq-res-xq-mask/src/":"www/assets/xq-mask/"
                 }]
             }
         ],
@@ -40,7 +40,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "resource/xq-mask/":"resource/xq-mask/"
+                    "www/assets/xq-mask/":"www/assets/xq-mask/"
                 }]
             }
         ]
