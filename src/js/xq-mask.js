@@ -1,7 +1,7 @@
 /*!
- * xq-mask v1.0.1 (https://xqkeji.cn/demo/xq-mask)
+ * xq-mask v1.0.3 (https://xqkeji.cn/demo/xq-mask)
  * Author xqkeji.cn
- * LICENSE SSPL-1.0
+ * LICENSE AGPL-3.0-only OR LicenseRef-xqkeji-commercial
  * Copyright 2024 xqkeji.cn
  */
  "use strict";
